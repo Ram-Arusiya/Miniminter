@@ -1,0 +1,130 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    color-scheme: dark;
+    --anime-red: #ff4b4b;
+    --anime-cyan: #00f0ff;
+    --anime-amber: #ffb800;
+    --anime-mint: #00e676;
+    --anime-violet: #b366ff;
+  }
+
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: #07080d;
+    color: #eceff4;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Space Grotesk', system-ui, sans-serif;
+    letter-spacing: -0.02em;
+  }
+
+  code, pre, .font-mono {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+}
+
+/* animejs.com-inspired Swiss precision dark engineering grid */
+.quantum-grid-bg {
+  background-color: #07080d;
+  background-image:
+    radial-gradient(circle at 15% 8%, rgba(0, 240, 255, 0.09), transparent 34%),
+    radial-gradient(circle at 85% 12%, rgba(255, 75, 75, 0.08), transparent 34%),
+    radial-gradient(circle at 50% 88%, rgba(179, 102, 255, 0.08), transparent 42%),
+    linear-gradient(to right, rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 100% 100%, 32px 32px, 32px 32px;
+}
+
+.anime-blueprint-card {
+  position: relative;
+  background: linear-gradient(180deg, rgba(14, 16, 24, 0.92), rgba(9, 11, 17, 0.96));
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 22px 60px -15px rgba(0, 0, 0, 0.8);
+}
+
+/* Crisp Swiss corner '+' registration marks like animejs.com */
+.anime-crosshairs::before,
+.anime-crosshairs::after {
+  content: '+';
+  position: absolute;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12px;
+  line-height: 1;
+  color: rgba(255, 255, 255, 0.28);
+  pointer-events: none;
+}
+.anime-crosshairs::before {
+  top: 8px;
+  left: 10px;
+}
+.anime-crosshairs::after {
+  top: 8px;
+  right: 10px;
+}
+
+.glass-panel {
+  background: linear-gradient(165deg, rgba(14, 17, 27, 0.88), rgba(8, 10, 18, 0.94));
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.095);
+  box-shadow: 0 18px 50px -12px rgba(0, 0, 0, 0.72);
+}
+
+.text-gradient-quantum {
+  background: linear-gradient(92deg, #00f0ff 0%, #b366ff 52%, #ff4b4b 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-gradient-mint {
+  background: linear-gradient(92deg, #00e676 0%, #00f0ff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Custom animejs.com timeline scrubber range input */
+.anime-timeline-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+.anime-timeline-slider::-webkit-slider-runnable-track {
+  height: 6px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+}
+.anime-timeline-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  margin-top: -6px;
+  width: 18px;
+  height: 18px;
+  border-radius: 4px;
+  background: #ff4b4b;
+  border: 2px solid #ffffff;
+  box-shadow: 0 0 16px rgba(255, 75, 75, 0.85);
+  transition: transform 0.12s ease;
+}
+.anime-timeline-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.18);
+}
+
+/* Custom sleek scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #07080d;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.24);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 240, 255, 0.5);
+}
